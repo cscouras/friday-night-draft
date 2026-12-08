@@ -778,5 +778,70 @@
         }
       }
     ]
+  },
+  {
+    "week": 13,
+    "matchups": [
+      {
+        "team1": {
+          "teamId": 9,
+          "teamName": "Gibbs It t'Zay Now",
+          "score": 102.2
+        },
+        "team2": {
+          "teamId": 8,
+          "teamName": "The Naberhood",
+          "score": 63.8
+        }
+      },
+      {
+        "team1": {
+          "teamId": 1,
+          "teamName": "GoFundMe-Help Caleb Walk Again",
+          "score": 107.86
+        },
+        "team2": {
+          "teamId": 7,
+          "teamName": "Save The Clock Tower!",
+          "score": 96.92
+        }
+      },
+      {
+        "team1": {
+          "teamId": 2,
+          "teamName": "Three Petes",
+          "score": 113.88
+        },
+        "team2": {
+          "teamId": 6,
+          "teamName": "Tennessee Banjos",
+          "score": 150.72
+        }
+      },
+      {
+        "team1": {
+          "teamId": 3,
+          "teamName": "Burrowing My Sorrows",
+          "score": 69.74
+        },
+        "team2": {
+          "teamId": 4,
+          "teamName": "Harry Heilmans Ghost",
+          "score": 68.82
+        }
+      },
+      {
+        "team1": {
+          "teamId": 5,
+          "teamName": "OnlyFins",
+          "score": 111.88
+        },
+        "team2": {
+          "teamId": 10,
+          "teamName": "Mike Finnerty",
+          "score": 70
+        }
+      }
+    ]
   }
 ]
